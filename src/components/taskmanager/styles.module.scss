@@ -1,0 +1,124 @@
+.mainWrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+
+  .addTaskBtn {
+    direction: rtl;
+
+    button {
+      background-color: #89623a;
+      border: 1px solid #625e5b;
+      border-radius: 8px;
+      width: 150px;
+      height: 40px;
+      border: none;
+
+      &:hover {
+        color: white;
+        transition: ease 0.3s;
+        cursor: pointer;
+      }
+    }
+  }
+
+  .taskManager {
+    border: solid black 1px;
+    height: 100%;
+    padding: 5%;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+
+    .completedTask,
+    .inCompletedTask {
+      width: 45%;
+    }
+
+    .completedTaskText,
+    .inCompletedTaskText {
+      font-size: 24px;
+      font-weight: 600;
+      margin-bottom: 15px;
+      justify-self: center;
+    }
+
+    .divider {
+      border: 1px solid black;
+      height: 100%;
+    }
+  }
+
+  .modalAddTaskContent {
+    button {
+      background-color: #89623a;
+      border: 1px solid #625e5b;
+      border-radius: 8px;
+      width: 150px;
+      height: 40px;
+      border: none;
+
+      &:hover {
+        color: white;
+        transition: ease 0.3s;
+        cursor: pointer;
+      }
+    }
+  }
+
+  .taskRow {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #ccc;
+    padding: 10px 0;
+  }
+
+  .taskTitle {
+    font-size: 18px;
+    font-weight: 500;
+    cursor: pointer;
+  }
+
+  .actions {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .deleteBtn {
+    background-color: red;
+    height: 30px;
+    width: 65px;
+    color: white;
+    border: none;
+    border-radius: 8px;
+
+    &:hover {
+      color: black;
+      transition: ease 0.3s;
+      cursor: pointer;
+    }
+  }
+
+  .editBtn {
+    background-color: #89623a;
+    border-radius: 8px;
+    height: 30px;
+    width: 65px;
+    border: none;
+
+    &:hover {
+      color: white;
+      transition: ease 0.3s;
+      cursor: pointer;
+    }
+  }
+
+  .checkbox {
+    width: 20px;
+    height: 20px;
+    accent-color: green;
+    cursor: pointer;
+  }
+}

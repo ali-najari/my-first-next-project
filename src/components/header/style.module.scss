@@ -1,0 +1,39 @@
+    .header {
+      background-color: #9C724C;
+      align-items: center;
+      height: 100px;
+      display: flex;
+      justify-content: space-between;
+    .headerLinks{
+      padding: 5px;
+            a {
+        font-size: 20px;
+        font-weight:bolder;
+        padding: 20px;
+        text-decoration: none;
+        color: inherit;
+      }
+      a:hover{
+          color: black;
+          transition: ease 0.3s; 
+          text-decoration: underline; 
+      }
+    }
+    .logoutButton{
+    padding: 0px 5px;
+      button{
+      background-color: #e2d1bc;
+      border: 1px solid #625e5b;
+      border-radius: 8px;
+      width: 150px;
+      height: 40px;
+      border: none;
+      &:hover{
+        color: #9C724C;
+        transition: ease 0.3s; 
+        cursor: pointer;
+      }
+    }
+    }
+    }
+  
